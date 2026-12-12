@@ -47,3 +47,9 @@ https://github.com/user-attachments/assets/df4306bf-e2b0-4d8a-9eaf-2246d5bac4df
 • Přilož spodní víko a po celém obvodu ho jemně domáčkni, dokud všechno nezacvakne.
 
 • Zašroubuj šroubky na původní místa, zapni notebook a v zátěži ověř, že běží potichu a nepřehřívá se.
+
+dekovaní
+
+tímto bych chtěl podekovat Tatovi za pomoc s kompresorem
+
+Samotný postup a fotky jsou moje vlastní práce, umělá inteligence mi jen pomohla text lépe zformulovat
