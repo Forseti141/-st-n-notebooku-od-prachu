@@ -52,4 +52,4 @@ dekovaní
 
 tímto bych chtěl podekovat Tatovi za pomoc s kompresorem
 
-Samotný postup a fotky jsou moje vlastní práce, umělá inteligence mi jen pomohla text lépe zformulovat
+Samotný postup a fotky jsou moje vlastní práce, AI mi jen pomohla text lépe zformulovat
