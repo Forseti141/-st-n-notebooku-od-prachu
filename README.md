@@ -3,8 +3,11 @@ pololetni project
 
 
 Co budeš potřebovat
+
 • Malý křížový šroubovák
+
 • Plastové trsátko nebo starou platební kartu na otevření krytu
+
 • Stlačený vzduch ve spreji/vzduchovy kompresor (případně jemný štěteček)
 
 
