@@ -7,6 +7,11 @@ Co budeš potřebovat
 • Plastové trsátko nebo starou platební kartu na otevření krytu
 • Stlačený vzduch ve spreji/vzduchovy kompresor (případně jemný štěteček)
 
+
+0.Přehled komponent
+
+<img width="1147" height="864" alt="stahování (11)" src="https://github.com/user-attachments/assets/08de8084-aeb6-4def-a208-31977813b466" />
+
 1. Příprava
 
 • Notebook klasicky vypni přes Start, ne jen uspat, a vytáhni z něj nabíječku i všechny flashky nebo myš.
