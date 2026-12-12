@@ -55,6 +55,6 @@ https://github.com/user-attachments/assets/df4306bf-e2b0-4d8a-9eaf-2246d5bac4df
 
 dekovaní
 
-tímto bych chtěl podekovat Tatovi za pomoc s kompresorem
+tímto bych chtěl podekovat Tatovi za pomoc s kompresorem a s menší opravou (přilepovani odpadlych častí)
 
 Samotný postup a fotky jsou moje vlastní práce, AI mi jen pomohla text lépe zformulovat
