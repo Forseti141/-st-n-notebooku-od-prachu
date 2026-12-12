@@ -1,2 +1,2 @@
-# -st-n-notebooku-od-prachu
+# čistění-notebooku-od-prachu
 pololetni project 
