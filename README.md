@@ -2,7 +2,7 @@
 pololetni project 
 
 
-Co budeš potřebovat
+Co budeš potřebovat:
 
 • Malý křížový šroubovák
 
@@ -11,7 +11,7 @@ Co budeš potřebovat
 • Stlačený vzduch ve spreji/vzduchovy kompresor (případně jemný štěteček)
 
 
-0.Přehled komponent
+0.Přehled komponentů
 
 <img width="1147" height="864" alt="stahování (11)" src="https://github.com/user-attachments/assets/08de8084-aeb6-4def-a208-31977813b466" />
 
