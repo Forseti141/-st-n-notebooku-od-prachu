@@ -1,5 +1,6 @@
 # čistění-notebooku-od-prachu
-pololetni project 
+pololetni project:
+od Vojtěch Horáček
 
 
 Co budeš potřebovat:
