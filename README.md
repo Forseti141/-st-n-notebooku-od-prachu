@@ -13,6 +13,8 @@ https://www.geeklife.cz/cistit-notebook/
 
 https://www.premocz.eu/jak-vycistit-notebook
 
+https://www.hwinfo.com -software na sledovani teplot
+
 Co budeš potřebovat:
 
 • Malý křížový šroubovák
