@@ -1,5 +1,5 @@
 # čistění-notebooku-od-prachu
-autor: Vojtěch Horáček
+autor: Vojtěch Horáček (S3E)
 
 cíl návodu:
 
