@@ -9,7 +9,7 @@ Cílem tohohle návodu je ukázat, jak bezpečně otevřít notebook a vyfoukat 
 
 citování odkazu:
 
-https://www.asus.com/cz/support/faq/1003050/
+https://www.geeklife.cz/cistit-notebook/
 
 https://www.premocz.eu/jak-vycistit-notebook
 
