@@ -1,11 +1,9 @@
 # čistění-notebooku-od-prachu
-pololetni project
 autor:
 
 od Vojtěch Horáček
 
-cíl:
-
+cíl návodu:
 Cílem tohohle návodu je ukázat, jak bezpečně otevřít notebook a vyfoukat z něj prach doma bez nutnosti dávat ho do servisu. Díky tomu klesnou teploty, ztiší se větráky a notebook se nebude v zátěži zbytečně zpomalovat
 
 Co budeš potřebovat:
