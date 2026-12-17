@@ -7,8 +7,6 @@ Cílem tohohle návodu je ukázat, jak bezpečně otevřít notebook a vyfoukat 
 
 citování zdroju:
 
-Seznam použitých zdrojů
-
 GEEKLIFE. Jak vyčistit notebook. Návod krok za krokem [online]. 2023 [cit. 2026-12-17]. Dostupné z: https://www.geeklife.cz/cistit-notebook/
 
 PREMO. Jak vyčistit notebook [online]. [cit. 2026-12-17]. Dostupné z: https://www.premocz.eu/jak-vycistit-notebook
