@@ -5,14 +5,15 @@ cíl návodu:
 
 Cílem tohohle návodu je ukázat, jak bezpečně otevřít notebook a vyfoukat z něj prach doma bez nutnosti dávat ho do servisu. Díky tomu klesnou teploty, ztiší se větráky a notebook se nebude v zátěži zbytečně zpomalovat
 
-citování odkazu:
+citování zdroju:
 
-https://www.geeklife.cz/cistit-notebook/
+Seznam použitých zdrojů
 
-https://www.premocz.eu/jak-vycistit-notebook
+GEEKLIFE. Jak vyčistit notebook. Návod krok za krokem [online]. 2023 [cit. 2026-12-17]. Dostupné z: https://www.geeklife.cz/cistit-notebook/
 
-https://www.hwinfo.com -software na sledovani teplot
+PREMO. Jak vyčistit notebook [online]. [cit. 2026-12-17]. Dostupné z: https://www.premocz.eu/jak-vycistit-notebook
 
+HWiNFO. HWiNFO – Hardware Information, Analysis and Monitoring Tools [online]. [cit. 2026-12-17]. Dostupné z: https://www.hwinfo.com/
 Co budeš potřebovat:
 
 • Malý křížový šroubovák
