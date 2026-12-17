@@ -71,4 +71,4 @@ dekovaní
 
 tímto bych chtěl podekovat Tatovi za pomoc s kompresorem a s menší opravou (přilepovani odpadlych častí)
 
-Samotný postup a fotky jsou moje vlastní práce, AI mi jen pomohla text lépe zformulovat
+Samotný postup a fotky jsou moje vlastní práce, AI mi jen pomohla text lépe zformulovat a udelat podle norem
