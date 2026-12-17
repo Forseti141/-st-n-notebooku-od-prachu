@@ -12,6 +12,7 @@ GEEKLIFE. Jak vyčistit notebook. Návod krok za krokem [online]. 2023 [cit. 202
 PREMO. Jak vyčistit notebook [online]. [cit. 2026-12-17]. Dostupné z: https://www.premocz.eu/jak-vycistit-notebook
 
 HWiNFO. HWiNFO – Hardware Information, Analysis and Monitoring Tools [online]. [cit. 2026-12-17]. Dostupné z: https://www.hwinfo.com/
+
 Co budeš potřebovat:
 
 • Malý křížový šroubovák
